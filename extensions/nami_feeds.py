@@ -550,67 +550,6 @@ def parse_neocities(soup):
     return messages
 
 
-def parse_pillowfort(posts_json):
-    posts = posts_json["posts"]
-    messages = []
-    for post in posts:
-        if post["reblogged_from_post_id"]:  # do not count reblogs from other accounts
-            continue
-
-        url = f"https://www.pillowfort.social/posts/{post['id']}"
-
-        content: str = post["content"]
-        content = content.replace("<p>[READ-MORE]</p>", f"<details><summary>( Read More... )</summary>")
-        content = content.replace("<p>[/READ-MORE]</p>", "</details>")
-
-        desc = html_to_discord(BeautifulSoup(content, "html.parser"))["text"]
-        # if "[READ-MORE]" in desc:
-        #     desc = desc.split("[READ-MORE]")[0] + f"( [Read More...]({url}) )"
-
-        images = html_to_discord(BeautifulSoup(content, "html.parser"))["images"]  # images = []
-        for media in post["media"]:
-            if media["url"]:  # not null/None
-                if media["media_type"] == "picture":
-                    images.append({"src": media["url"]})
-                else:
-                    desc += "\n\n" + media["url"]
-
-        if post["privacy"] == "public":
-            message = Message("pillowfort",
-                            id = post["id"],
-                            title = post["title"],
-                            description = desc,
-                            url = url,
-                            images = images,
-                            timestamp = post["publish_at"],
-                            author = post["username"],
-                            author_icon = post["avatar_url"],
-                            tags = " ".join(["#" + tag for tag in post["tags"]]),
-                            nsfw = post["nsfw"])
-        else:
-            ping = True
-            if post["privacy"] == "users":
-                desc = "[This post is only visible to logged in users.]"
-            elif post["privacy"] == "followers":
-                desc = "[This post is only visible to followers.]"
-            elif post["privacy"] == "mutuals":
-                desc = "[This post is only visible to mutuals.]"
-                ping = False
-            else:
-                raise ValueError("unknown pillowfort post privacy value")
-            message = Message("pillowfort",
-                            id = post["id"],
-                            description=desc,
-                            url = url,
-                            timestamp = post["publish_at"],
-                            author = post["username"],
-                            author_icon = post["avatar_url"],
-                            nsfw = post["nsfw"],
-                            ping = ping)
-        messages.append(message)
-    return messages
-
-
 def parse_apoc(soup):
     saved_ids = json.load(open("feed_data.json", "r"))['apoc']['saved_ids']
     # we want to check id early to avoid checking every single recent comic
@@ -802,7 +741,6 @@ funcs = {
     "tcs":              parse_tcs,
     "site_updates":     parse_site_updates,
     "youtube":          parse_youtube,
-    "pillowfort":       parse_pillowfort,
     "patreon":          parse_patreon,
     "nsfw_patreon":     parse_patreon,
     "forums":           parse_forums,
@@ -825,7 +763,7 @@ class NamiFeeds(commands.Cog):
     async def feeds(self):
         # soups = {}
 
-        for s in ["forums", "wikitreatia", "apoc", "tcs", "ask", "youtube", "pillowfort", "patreon", "nsfw_patreon", "announcements",
+        for s in ["forums", "wikitreatia", "apoc", "tcs", "ask", "youtube", "patreon", "nsfw_patreon", "announcements",
                   "post_status", "posts", "newsfeed", "site_updates", "status_cafe", "blog", "trick", "neocities"]:
             try:
                 source: dict = SOURCES[s]
@@ -843,9 +781,6 @@ class NamiFeeds(commands.Cog):
         headers = {} # source["headers"].copy()
         if "etag" in source.keys():
             headers["If-None-Match"] = source["etag"]
-        if source["name"] == "pillowfort":
-            headers["Cookie"] = os.environ["PF_COOKIE"]
-            headers["X-CSRF-Token"] = os.environ["PF_X-CSRF-TOKEN"]
 
         response = requests.get(source["link"], headers=headers, timeout=6.1)
 
