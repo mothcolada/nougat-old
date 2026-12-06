@@ -388,7 +388,7 @@ def parse_newsfeed(soup):
     return messages
 
 
-def parse_posts(soup):
+def parse_posts(soup, source):
     posts = soup.find_all("article")
 
     messages = []
@@ -400,7 +400,7 @@ def parse_posts(soup):
             if len(tags) > 0:
                 footer += "  •  " + "  ".join(tags)
 
-        message = Message("posts",
+        message = Message(source["name"],
                           id = post.find("time").string,  # should be fine as long as two posts don't have the same timestamp in separate page updates
                           description = html_to_discord(post)["text"],
                           images = html_to_discord(post)["images"],
@@ -731,6 +731,7 @@ funcs = {
     "announcements":    parse_announcements,
     "newsfeed":         parse_newsfeed,
     "posts":            parse_posts,
+    "senbei_posts":     parse_posts,
     "post_status":      parse_post_status,
     "blog":             parse_blog,
     "ask":              parse_ask,
@@ -764,7 +765,7 @@ class NamiFeeds(commands.Cog):
         # soups = {}
 
         for s in ["forums", "wikitreatia", "apoc", "tcs", "ask", "youtube", "patreon", "nsfw_patreon", "announcements",
-                  "post_status", "posts", "newsfeed", "site_updates", "status_cafe", "blog", "trick", "neocities"]:
+                  "post_status", "posts", "senbei_posts", "newsfeed", "site_updates", "status_cafe", "blog", "trick", "neocities"]:
             try:
                 source: dict = SOURCES[s]
                 await self.check(source)
@@ -809,7 +810,11 @@ class NamiFeeds(commands.Cog):
         if not soup:
             return []
 
-        posts: list[Message] = funcs[source["name"]](soup)
+        func = funcs[source["name"]]
+        if source["name"] in ["posts", "senbei_posts"]:
+            posts: list[Message] = func(soup, source)
+        else:
+            posts: list[Message] = func(soup)
         posts.reverse()  # reversed so earlier posts are read and sent first if there are multiple
         
         # remove any already-seen posts
