@@ -18,7 +18,7 @@
         "saved_ids": [
             "/images/BETH_Vinyl_StoreFront_740x.png"
         ],
-        "etag": "W/\"6afa3cdd-74a2\""
+        "etag": "W/\"6b18491e-7526\""
     },
     "newsfeed": {
         "name": "newsfeed",
@@ -52,7 +52,7 @@
             "11/2/2026",
             "11/15/2026"
         ],
-        "etag": "W/\"6afa3cdd-74a2\""
+        "etag": "W/\"6b18491e-7526\""
     },
     "posts": {
         "name": "posts",
@@ -306,11 +306,11 @@
             "8/26/2026, 8:45pm",
             "9/20/2026, 9:41pm",
             "9/23/2026, 3:55pm",
+            "12/5/2026, 9:48pm",
             "10/17/2026, 8:30am",
             "10/18/2026, 9:50am",
             "10/21/2026, 4:44pm",
-            "10/26/2026, 11:37am",
-            "12/5/2026, 9:48pm"
+            "10/26/2026, 11:37am"
         ],
         "etag": "W/\"6b14f764-a7e3\""
     },
@@ -358,7 +358,7 @@
             "tag:nomnomnami.pika.page,2005:Post/129932",
             "tag:nomnomnami.pika.page,2005:Post/130605"
         ],
-        "etag": "W/\"9574fee7072f81f9b2223413011be70a\""
+        "etag": "W/\"4159a2b87454ec0e02e3171254d7d096\""
     },
     "ask": {
         "name": "ask",
@@ -420,7 +420,8 @@
             "https://status.cafe/users/nomnomnami/286159",
             "https://status.cafe/users/nomnomnami/289142",
             "https://status.cafe/users/nomnomnami/291649",
-            "https://status.cafe/users/nomnomnami/293340"
+            "https://status.cafe/users/nomnomnami/293340",
+            "https://status.cafe/users/nomnomnami/296308"
         ]
     },
     "neocities": {
@@ -454,7 +455,8 @@
             "https://neocities.org/site/nomnomnami?event_id=7882224",
             "https://neocities.org/site/nomnomnami?event_id=7892442",
             "https://neocities.org/site/nomnomnami?event_id=7946720",
-            "https://neocities.org/site/nomnomnami?event_id=8076966"
+            "https://neocities.org/site/nomnomnami?event_id=8076966",
+            "https://neocities.org/site/nomnomnami?event_id=8094076"
         ]
     },
     "trick": {
@@ -501,7 +503,7 @@
             "tag:trick.pika.page,2005:Post/119139",
             "tag:trick.pika.page,2005:Post/135263"
         ],
-        "etag": "W/\"3791125ee9ff3224bc140f80433a435a\""
+        "etag": "W/\"33f49538b52306d87a534e8f4f9cda43\""
     },
     "apoc": {
         "name": "apoc",
@@ -541,7 +543,8 @@
             "https://another-piece-of-candy.thecomicseries.com/comics/pl/3143023/",
             "https://another-piece-of-candy.thecomicseries.com/comics/pl/3143026/",
             "https://another-piece-of-candy.thecomicseries.com/comics/pl/3162161/",
-            "https://another-piece-of-candy.thecomicseries.com/comics/pl/3143031/"
+            "https://another-piece-of-candy.thecomicseries.com/comics/pl/3143031/",
+            "https://another-piece-of-candy.thecomicseries.com/comics/pl/3208811/"
         ]
     },
     "tcs": {
@@ -648,9 +651,10 @@
             "10/16/2026put up a page for my new album, [ruminations](https://nomnomnami.com/music/albums/ruminations.html) (haven't made a proper announcement yet but whatever it's my site i do what i want)",
             "10/25/2026FINALLY updated my [news archive](https://nomnomnami.com/news/) for this year, but it's just text and no pics yet...",
             "10/26/2026made a [WWT devlog](https://nomnomnami.com/posts/senbei.html) to match the timber one i made during NWT's development.",
-            "11/4/2026finally sat down and wrote up an [AI policy](https://nomnomnami.com/ai-policy.html)--pretty much all the ways i avoid using it and the few places i cannot escape"
+            "11/4/2026finally sat down and wrote up an [AI policy](https://nomnomnami.com/ai-policy.html)--pretty much all the ways i avoid using it and the few places i cannot escape",
+            "12/8/2026updated [projects](https://nomnomnami.com/projects.html) page"
         ],
-        "etag": "W/\"6afa3cdd-74a2\""
+        "etag": "W/\"6b18491e-7526\""
     },
     "post_status": {
         "name": "post_status",
@@ -714,7 +718,8 @@
             "172652901",
             "173591803",
             "174105878",
-            "175188450"
+            "175188450",
+            "176870880"
         ]
     },
     "nsfw_patreon": {
@@ -895,7 +900,21 @@
             "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Mason_AU_characters&diff=873&oldid=856",
             "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Slate_AU_characters&diff=874&oldid=857",
             "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:NCG&diff=875&oldid=741",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=876&oldid=868"
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=876&oldid=868",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Toffee&diff=877&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Manual_of_Style&diff=878&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Toffee&diff=879&oldid=877",
+            "https://wiki.lonelywolftre.at/wiki/Template:Module-nav",
+            "https://wiki.lonelywolftre.at/wiki/Template:LangSwitch",
+            "https://wiki.lonelywolftre.at/wiki/Template:Collapse",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Main_Page&diff=880&oldid=841",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Strudel&diff=881&oldid=833",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Manual_of_Style&diff=882&oldid=878",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Manual_of_Style&diff=883&oldid=882",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Astra%27s_Garden_characters&diff=884&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:MoxDonald%27s_characters&diff=885&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_characters&diff=886&oldid=690",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=887&oldid=876"
         ],
         "etag": ""
     }
