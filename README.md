@@ -1,5 +1,5 @@
 ## Nougat
-a bot for the unofficial Namiverse Discord server
+a bot for the unofficial Namicafé Discord server
 
 NomnomNami feed updates (posts, blog, APoC, asks, etc.) and daily characters (server icon)
 

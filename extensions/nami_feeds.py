@@ -304,6 +304,8 @@ def html_to_discord(html: Tag):  # TODO: rewrite this too
                         text += " " + EMOJI[grandchild["src"].split("/")[-1].split(".")[0]] + " "
                     else:
                         images.append(grandchild)
+        elif child.name == "h2":
+            text += "\n## " + paragraph(child)
         elif child.name == "h3":
             text += "\n### " + paragraph(child)
         elif child.name == "small":
@@ -727,6 +729,28 @@ def parse_wiki(soup):
     return messages
 
 
+def parse_wwt(soup: BeautifulSoup):
+    timestamp = soup.find('div', {'class': 'update_timestamp'})
+    if not timestamp:
+        raise Exception("no timestamp found for weember")
+    abbr = timestamp.find('abbr')
+    if not abbr:
+        raise Exception("no abbr found for weember")
+    update_time = str(abbr['title'])
+    desc = soup.find('div', {'class': 'formatted_description'}) or None
+    if desc is not None:
+        desc = str(html_to_discord(desc)["text"])
+                    
+    messages = [
+        Message("wwt",
+                id = update_time,
+                description = desc,
+                timestamp = update_time)
+    ]
+
+    return messages
+
+
 funcs = {
     "announcements":    parse_announcements,
     "newsfeed":         parse_newsfeed,
@@ -745,7 +769,8 @@ funcs = {
     "patreon":          parse_patreon,
     "nsfw_patreon":     parse_patreon,
     "forums":           parse_forums,
-    "wikitreatia":      parse_wiki
+    "wikitreatia":      parse_wiki,
+    "wwt":              parse_wwt
 }
 
 
@@ -764,7 +789,7 @@ class NamiFeeds(commands.Cog):
     async def feeds(self):
         # soups = {}
 
-        for s in ["forums", "wikitreatia", "apoc", "tcs", "ask", "youtube", "patreon", "nsfw_patreon", "announcements",
+        for s in ["wwt", "forums", "wikitreatia", "apoc", "tcs", "ask", "youtube", "patreon", "nsfw_patreon", "announcements",
                   "post_status", "posts", "senbei_posts", "newsfeed", "site_updates", "status_cafe", "blog", "trick", "neocities"]:
             try:
                 source: dict = SOURCES[s]
@@ -779,11 +804,14 @@ class NamiFeeds(commands.Cog):
 
     
     def fetch_source(self, source: dict):
-        headers = {} # source["headers"].copy()
+        headers = {}  # source["headers"].copy()
+        if source["name"] == "wwt":
+            headers = {"Cookie": os.environ['WWT_COOKIE']}
         if "etag" in source.keys():
             headers["If-None-Match"] = source["etag"]
 
-        response = requests.get(source["link"], headers=headers, timeout=6.1)
+        url = source["link"].replace("{WWT_PASSWORD}", os.environ['WWT_PASSWORD'])
+        response = requests.get(url, headers=headers, timeout=6.1)
 
         if response.status_code == 304:  # not modified
             return None

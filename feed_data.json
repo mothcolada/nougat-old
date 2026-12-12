@@ -242,9 +242,10 @@
             "10/26/2026, 2:05pm",
             "10/31/2026, 8:31am",
             "11/6/2026, 9:43am",
-            "11/15/2026, 3:42pm"
+            "11/15/2026, 3:42pm",
+            "12/11/2026, 8:57am"
         ],
-        "etag": "W/\"6afa437b-23ad2\""
+        "etag": "W/\"6b1c2b98-23edb\""
     },
     "senbei_posts": {
         "name": "senbei_posts",
@@ -456,7 +457,9 @@
             "https://neocities.org/site/nomnomnami?event_id=7892442",
             "https://neocities.org/site/nomnomnami?event_id=7946720",
             "https://neocities.org/site/nomnomnami?event_id=8076966",
-            "https://neocities.org/site/nomnomnami?event_id=8094076"
+            "https://neocities.org/site/nomnomnami?event_id=8094076",
+            "https://neocities.org/site/nomnomnami?event_id=8105643",
+            "https://neocities.org/site/nomnomnami?event_id=8113937"
         ]
     },
     "trick": {
@@ -676,9 +679,10 @@
         "saved_ids": [
             "10/26/2026**working on:** website and comics\n**listening to:** [\u300eHerencia (Heritage)\u300f\ud80c\udd43 ft. Otomachi Una](https://youtu.be/BSgSbhw7okQ?si=B-4g6NgoH1KHMdFF)\n**the vibe:** sad about pillowfort!!!\n**playing:** just finished paranormasight: the mermaid's curse\n",
             "11/6/2026**working on:** comics\n**listening to:** [\u300eHerencia (Heritage)\u300f\ud80c\udd43 ft. Otomachi Una](https://youtu.be/BSgSbhw7okQ?si=B-4g6NgoH1KHMdFF)\n**the vibe:** but i don't WANNA go on vacation\n**playing:** village in the shade\n",
-            "11/15/2026**working on:** relaxing\n**listening to:** [village in the shade main theme](https://www.youtube.com/watch?v=i6XBzz_xgKI)\n**the vibe:** vacation mode\n**playing:** village in the shade\n"
+            "11/15/2026**working on:** relaxing\n**listening to:** [village in the shade main theme](https://www.youtube.com/watch?v=i6XBzz_xgKI)\n**the vibe:** vacation mode\n**playing:** village in the shade\n",
+            "12/11/2026**working on:** WEEK WITH TIMBER!!!!!!!! YAAAAAAY\n**listening to:** [\u81ea\u5815\u697d](https://youtu.be/zQ58S43lkP0)\n**the vibe:** extreme frenzy\n**playing:** balatro\n"
         ],
-        "etag": "W/\"6afa437b-23ad2\""
+        "etag": "W/\"6b1c2b98-23edb\""
     },
     "patreon": {
         "name": "patreon",
@@ -720,7 +724,8 @@
             "174105878",
             "175188450",
             "176870880"
-        ]
+        ],
+        "etag": ""
     },
     "nsfw_patreon": {
         "name": "patreon",
@@ -754,7 +759,31 @@
             "165395282",
             "172953732",
             "172954485"
-        ]
+        ],
+        "etag": ""
+    },
+    "wwt": {
+        "name": "wwt",
+        "link": "https://nomnomnami.itch.io/week-with-timber?password={WWT_PASSWORD}",
+        "headers": {
+            "Accept": "text/html"
+        },
+        "channel": 1537116001492017161,
+        "role": 1555358852558487592,
+        "embed": {
+            "url": "https://nomnomnami.itch.io/week-with-timber",
+            "author": null,
+            "author_url": null,
+            "author_icon": null,
+            "footer": "Week with Timber",
+            "color": 16757386,
+            "timestamp_format": "%d %B %Y @ %H:%M %Z",
+            "footer_icon": null
+        },
+        "saved_ids": [
+            "30 September 2026 @ 13:59 UTC"
+        ],
+        "etag": ""
     },
     "forums": {
         "name": "forums",
@@ -823,98 +852,26 @@
             "footer_icon": null
         },
         "saved_ids": [
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/common.css&diff=710&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Spoilers&diff=711&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/styles.css&diff=712&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Spoilers&diff=713&oldid=711",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:LWT_dialogue_border.png&diff=714&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/style.css&diff=716&oldid=712",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice&diff=717&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/style.css&diff=718&oldid=716",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Spoilers&diff=719&oldid=713",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Stub&diff=720&oldid=704",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice&diff=721&oldid=717",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Moxie_face34-5.png&diff=722&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:NSFW&diff=723&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Treat&diff=724&oldid=694",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/style.css&diff=725&oldid=718",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice&diff=726&oldid=721",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Night_with_Timber&diff=727&oldid=697",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Cover_CS.png&diff=728&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=User:Misew&diff=729&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Icon_Treat.png&diff=730&oldid=3",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Treat_S2.png&diff=731&oldid=87",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Lime_face60-2.png&diff=732&oldid=707",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Moxie_face34-5.png&diff=733&oldid=722",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Icon_Timber.png&diff=735&oldid=57",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=User:Sato&diff=737&oldid=0",
-            "https://wiki.lonelywolftre.at/wiki/Strudel",
-            "https://wiki.lonelywolftre.at/wiki/Treat",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Cover_CS.png&diff=738&oldid=728",
-            "https://wiki.lonelywolftre.at/wiki/Template:Infobox/doc",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Treat&diff=739&oldid=734",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Mochi&diff=740&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:NCG&diff=741&oldid=699",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Mochi&diff=742&oldid=740",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Noncanon&diff=743&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Syrup2Nav&diff=744&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Salt_artwork&diff=817&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Phoenix_artwork&diff=818&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Games&diff=819&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Comics&diff=820&oldid=0",
-            "https://wiki.lonelywolftre.at/wiki/Template:Redirect",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Moxie_DT.png&diff=821&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Moxie&diff=822&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=BAD_END_THEATER&diff=823&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Cover_BET.png&diff=824&oldid=65",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Character&diff=827&oldid=781",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Astragalus_S2.png&diff=828&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Astragalus&diff=829&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Astragalus&diff=830&oldid=829",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:AstrasGardenNav&diff=831&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Strudel&diff=833&oldid=736",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Butterscotch_S2.png&diff=834&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=835&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Poffin_SS.png&diff=836&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Poffin&diff=837&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:TCSNav&diff=838&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Poffin&diff=839&oldid=837",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=840&oldid=835",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Main_Page&diff=841&oldid=641",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Syrup_2:_Candy_Alchemy_RPG_characters&diff=861&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:First_Kiss_at_a_Spooky_Soiree_characters&diff=862&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Characters_by_race&diff=863&oldid=277",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Charm_Studies_characters&diff=864&oldid=858",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Charm_Studies&diff=865&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Content&diff=866&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Dogs&diff=867&oldid=0",
-            "https://wiki.lonelywolftre.at/wiki/Template:Lua",
-            "https://wiki.lonelywolftre.at/wiki/Template:Tracked",
-            "https://wiki.lonelywolftre.at/wiki/Template:Tracked/layout",
-            "https://wiki.lonelywolftre.at/wiki/Template:Tracked/styles.css",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=868&oldid=840",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Another_piece_of_candy_characters&diff=869&oldid=854",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Syrup_2:_Candy_Alchemy_RPG_characters&diff=870&oldid=861",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Night_with_Timber_characters&diff=871&oldid=859",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:The_Foxy_Catch_characters&diff=872&oldid=855",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Mason_AU_characters&diff=873&oldid=856",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Slate_AU_characters&diff=874&oldid=857",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:NCG&diff=875&oldid=741",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=876&oldid=868",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Toffee&diff=877&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Manual_of_Style&diff=878&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Toffee&diff=879&oldid=877",
-            "https://wiki.lonelywolftre.at/wiki/Template:Module-nav",
-            "https://wiki.lonelywolftre.at/wiki/Template:LangSwitch",
-            "https://wiki.lonelywolftre.at/wiki/Template:Collapse",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Main_Page&diff=880&oldid=841",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Strudel&diff=881&oldid=833",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Manual_of_Style&diff=882&oldid=878",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Manual_of_Style&diff=883&oldid=882",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Astra%27s_Garden_characters&diff=884&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:MoxDonald%27s_characters&diff=885&oldid=0",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_characters&diff=886&oldid=690",
-            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=List_of_unseen_characters&diff=887&oldid=876"
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Characters_who_use_he/they_pronouns&diff=909&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Characters_who_use_she/they_pronouns&diff=910&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Characters_who_use_he/him_pronouns&diff=911&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/style.css&diff=912&oldid=725",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice&diff=913&oldid=850",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Noncanon&diff=914&oldid=743",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Template:Notice/style.css&diff=915&oldid=912",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Category:Timber%27s_Community_Service_characters&diff=916&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Syrup_S2.png&diff=917&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Pastille_S2.png&diff=918&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Gumdrop_S2.png&diff=919&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Periwinkle_S2.png&diff=920&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Cassia_S2.png&diff=921&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Timber_S2.png&diff=922&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Spice_S2.png&diff=923&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=File:Thyme_S2.png&diff=924&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Lime&diff=925&oldid=903",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Wikitreatia:Rules&diff=926&oldid=0",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Main_Page&diff=927&oldid=880",
+            "https://wiki.lonelywolftre.at/mediawiki/index.php?title=Treat&diff=928&oldid=899"
         ],
         "etag": ""
     }
